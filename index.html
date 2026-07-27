@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 7 – Un retrato del amor | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo { background:#fff; border-left:5px solid #34495e; padding:15px; margin-bottom:20px; font-style:italic }
+    .boton, .sub-boton, .volver { display:flex; align-items:center; gap:10px; width:100%; padding:15px; margin:10px 0; font-size:16px; background:#3498db; color:#fff; border:none; border-radius:8px; cursor:pointer; text-align:left }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{ display:none; padding:15px; background:#fff; border:2px solid #2980b9; border-radius:8px; margin-bottom:20px }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow }
+    .dot-blue{ background:navy }
+    .dot-green{ background:green }
+    .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 7: Un retrato del amor – Guía Interactiva MEAC</h1>
+
+  <div class="versiculo">
+    «Ahora permanecen estos tres dones: la fe, la esperanza y el amor. Pero el mayor es el amor»<br/>
+    <strong>1 Corintios 13:13</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> Cuando piensas en el amor cristiano, ¿qué crees que cuesta más vivir: tener paciencia, perdonar, dejar de buscar lo propio, alegrarse con la verdad o perseverar cuando una relación se vuelve difícil? ¿Qué evidencia concreta ves de esto en tu vida?</p>
+    <p class="ejemplo">Ejemplo 1: “Me cuesta más no guardar rencor cuando alguien me ha herido, porque a veces recuerdo la ofensa muchas veces”.</p>
+    <p class="ejemplo">Ejemplo 2: “Necesito aprender a ser más paciente, especialmente con las personas que piensan o actúan de manera diferente a mí”.</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> El maestro invita a cada persona completar una frase breve: “El amor cristiano se demuestra cuando…” o “Necesito reflejar más el amor de Jesús al…”. Todos participan en orden, con Biblia y folleto en mano, en un ambiente de respeto y reflexión.</p>
+    <p class="ejemplo">Ejemplo 1: “El amor cristiano se demuestra cuando perdonamos y dejamos de llevar la cuenta de las ofensas”.</p>
+    <p class="ejemplo">Ejemplo 2: “Necesito reflejar más el amor de Jesús al escuchar con paciencia antes de responder”.</p>
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      1 Corintios 13:1-3<br/>
+      <span class="desarrollo">Pablo enseña que los dones, el conocimiento, la fe y aun los mayores sacrificios pierden su valor si no están motivados por el amor. El amor no es un complemento opcional, sino la esencia que da sentido a toda experiencia cristiana.</span><br/>
+
+      1 Corintios 13:4-7<br/>
+      <span class="desarrollo">Este pasaje describe lo que el amor hace y lo que evita. El amor es paciente, bondadoso, perseverante y esperanzado; no envidia, no se jacta, no busca lo suyo, no se irrita fácilmente ni guarda rencor.</span><br/>
+
+      Mateo 24:12<br/>
+      <span class="desarrollo">Jesús advierte que, por el aumento de la maldad, el amor de muchos se enfriará. Esta advertencia muestra que el amor debe ser cuidado y renovado constantemente mediante una relación viva con Cristo.</span><br/>
+
+      Gálatas 5:22-23<br/>
+      <span class="desarrollo">El amor aparece como el primer fruto del Espíritu y está relacionado con el gozo, la paz, la paciencia, la bondad y el dominio propio. El amor verdadero no nace solo del esfuerzo humano, sino de la obra del Espíritu en la vida.</span><br/>
+
+      Juan 13:1, 34<br/>
+      <span class="desarrollo">Jesús amó a los suyos hasta el fin y ordenó a sus discípulos amarse como él los había amado. El modelo del amor cristiano no es nuestra preferencia personal, sino el amor sacrificado y constante de Cristo.</span><br/>
+
+      Juan 15:9, 12<br/>
+      <span class="desarrollo">Jesús invita a permanecer en su amor y manda amar a los demás como él nos amó. La capacidad de amar surge de recibir primero el amor de Cristo y vivir conectados con él.</span><br/>
+
+      1 Timoteo 1:14-16<br/>
+      <span class="desarrollo">Pablo reconoce que la gracia y el amor de Cristo fueron abundantes con él, aun siendo pecador. La paciencia de Jesús con Pablo se convierte en un ejemplo de cómo el amor transforma y da una nueva oportunidad.</span><br/>
+
+      1 Juan 3:16<br/>
+      <span class="desarrollo">Conocemos el amor porque Cristo puso su vida por nosotros. Por eso, el amor cristiano implica disposición a entregarse y servir, no solo expresar buenos sentimientos.</span><br/>
+
+      1 Juan 4:7-12, 19-21<br/>
+      <span class="desarrollo">Dios es amor, y quien ha sido alcanzado por ese amor debe amar también a los demás. No se puede afirmar que se ama a Dios mientras se odia al hermano, porque el amor recibido debe hacerse visible en las relaciones.</span><br/>
+
+      1 Corintios 13:8-13<br/>
+      <span class="desarrollo">Los dones tienen una función temporal, pero el amor nunca deja de existir. La fe, la esperanza y el amor resumen la vida cristiana, y el amor es el mayor porque expresa la naturaleza misma de Dios.</span>
+    </p>
+
+    <p class="nota"><strong>Resumen de la lección:</strong> El mensaje central de esta semana es que <strong>el amor es la esencia de la vida cristiana y el rasgo que mejor refleja el carácter de Jesús</strong>. En 1 Corintios 13:1-3, Pablo muestra que incluso los dones espirituales, el conocimiento, la fe y los grandes sacrificios carecen de valor si no nacen del amor. Luego, en 1 Corintios 13:4-7, presenta un retrato práctico del amor: es paciente, bondadoso, se alegra con la verdad, cree, espera y persevera; al mismo tiempo, no envidia, no se jacta, no se envanece, no busca lo suyo, no se irrita fácilmente ni guarda rencor. Mateo 24:12 advierte que el amor puede enfriarse cuando la maldad aumenta, mientras que Gálatas 5:22-23 recuerda que el amor es fruto del Espíritu. La lección también dirige la mirada a Jesús, quien amó hasta el fin, dio su vida por nosotros y nos mandó amar como él amó (Juan 13:1, 34; 1 Juan 3:16). Pablo mismo experimentó esa paciencia y gracia en 1 Timoteo 1:14-16. Finalmente, 1 Juan 4:7-12, 19-21 enseña que quien ama a Dios debe amar también a su hermano, y 1 Corintios 13:8-13 afirma que el amor nunca dejará de existir. Así, toda la lección nos invita a comprender que el amor no es solo emoción, sino una manera concreta de vivir, hablar, perdonar, servir y perseverar, siguiendo el ejemplo de Cristo.</p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>Según 1 Corintios 13:1-3, ¿por qué los dones y los sacrificios pierden su valor cuando no están motivados por amor?</li>
+      <p class="ejemplo">Ejemplo 1: “Porque pueden llamar la atención sobre la persona, pero no reflejar el carácter de Cristo”.</p>
+      <p class="ejemplo">Ejemplo 2: “Dios no mira solo lo que hacemos, sino también la motivación con la que lo hacemos”.</p>
+
+      <li>¿Qué características de 1 Corintios 13:4-7 te parecen más necesarias para las relaciones dentro de la iglesia?</li>
+      <p class="ejemplo">Ejemplo 1: “La paciencia y el no guardar rencor, porque muchos conflictos crecen cuando no sabemos perdonar”.</p>
+      <p class="ejemplo">Ejemplo 2: “También es necesario no buscar lo propio, porque la comunión se debilita cuando todos quieren imponer su voluntad”.</p>
+
+      <li>¿Cómo se relacionan Mateo 24:12 y Gálatas 5:22-23 con la necesidad de conservar vivo el amor?</li>
+      <p class="ejemplo">Ejemplo 1: “Mateo advierte que el amor puede enfriarse, y Gálatas muestra que necesitamos al Espíritu para mantenerlo vivo”.</p>
+      <p class="ejemplo">Ejemplo 2: “No basta con proponernos amar; necesitamos permanecer en Cristo para que el Espíritu transforme nuestro carácter”.</p>
+
+      <li>¿Qué nos enseñan Juan 13:1, 34; Juan 15:9, 12 y 1 Juan 3:16 acerca del modelo del amor cristiano?</li>
+      <p class="ejemplo">Ejemplo 1: “Que Jesús es el modelo, porque amó hasta el fin y estuvo dispuesto a entregar su vida”.</p>
+      <p class="ejemplo">Ejemplo 2: “Amar como Cristo significa servir, permanecer y sacrificarse por el bien de otros”.</p>
+
+      <li>¿Por qué 1 Juan 4:7-12, 19-21 y 1 Corintios 13:8-13 presentan el amor como la mayor virtud cristiana?</li>
+      <p class="ejemplo">Ejemplo 1: “Porque Dios mismo es amor y el amor seguirá existiendo cuando los dones ya hayan cumplido su propósito”.</p>
+      <p class="ejemplo">Ejemplo 2: “La fe y la esperanza son esenciales, pero el amor es el que hace visible el carácter de Dios en nuestras relaciones”.</p>
+    </ul>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Actividad de compromiso</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué característica del amor necesitas practicar más: paciencia, bondad, humildad, perdón, esperanza o perseverancia? ¿Con qué persona o situación concreta necesitas comenzar?</p>
+    <p class="ejemplo">Ejemplo 1: “Necesito practicar más el perdón con una persona a quien todavía recuerdo por lo que me hizo”.</p>
+    <p class="ejemplo">Ejemplo 2: “Debo ser más paciente en mi hogar y aprender a responder con bondad aun cuando estoy cansado”.</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Actividad guiada:</strong><br/>
+      1) El maestro pide que todos guarden un momento de silencio para pensar en una relación donde necesitan reflejar mejor el amor de Cristo.<br/>
+      2) Luego, quienes deseen, expresan una frase breve comenzando con: “Señor, ayúdame a amar cuando…” o “Señor, enséñame a no guardar…”.<br/>
+      3) El maestro cierra con una oración general pidiendo paciencia, bondad, perdón, humildad y perseverancia.</p>
+    <p class="ejemplo">Ejemplo 1: “Señor, ayúdame a amar cuando no soy comprendido y a responder sin irritarme”.</p>
+    <p class="ejemplo">Ejemplo 2: “Señor, enséñame a no guardar rencor y a mirar a los demás con la paciencia que tú tuviste conmigo”.</p>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal final</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Durante esta semana, elige una característica de 1 Corintios 13:4-7 y practícala de manera intencional cada día. Al final de la jornada, revisa cómo tus palabras y acciones reflejaron el amor de Jesús.</p>
+    <p class="ejemplo">Ejemplo 1: “Esta semana practicaré la paciencia y evitaré responder impulsivamente cuando algo me incomode”.</p>
+    <p class="ejemplo">Ejemplo 2: “Voy a realizar cada día una acción bondadosa sin esperar reconocimiento ni devolución”.</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad grupal:</strong><br/>
+      El maestro invita a cada persona completar una frase breve: “Como grupo queremos reflejar el amor de Jesús…”. Luego el maestro reúne las ideas principales y todos repiten juntos una declaración final.</p>
+    <p class="ejemplo">Ejemplo 1: “Como grupo queremos reflejar el amor de Jesús siendo pacientes, bondadosos y dispuestos a perdonar”.</p>
+    <p class="ejemplo">Ejemplo 2: “Como grupo queremos reflejar el amor de Jesús sirviendo sin egoísmo y perseverando en la unidad”.</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){ ocultarTodo(); document.getElementById('inicio').style.display='none'; document.getElementById(id).style.display='block'; }
+    function mostrarDetalle(id){ document.querySelectorAll('.sub-contenido').forEach(el => el.style.display='none'); document.getElementById(id).style.display='block'; }
+    function volverInicio(){ ocultarTodo(); document.getElementById('inicio').style.display='block'; }
+    function ocultarTodo(){ document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display='none'); }
+  </script>
+</body>
+</html>
